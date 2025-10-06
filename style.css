@@ -1,0 +1,103 @@
+/* General Page Styling */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffcc70, #ff8177);
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Converter Box */
+.converter {
+  width: 400px;
+  padding: 25px;
+  border: none;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Heading */
+.converter h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input & Select Rows */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  gap: 10px;
+}
+
+/* Input Styling */
+.converter input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.converter input:focus {
+  border-color: #ff8177;
+  outline: none;
+  box-shadow: 0px 0px 5px rgba(255, 129, 119, 0.5);
+}
+
+/* Select Styling */
+.converter select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #f8f8f8;
+  transition: 0.3s ease;
+}
+
+.converter select:hover {
+  border-color: #ff8177;
+}
+
+/* Button Styling */
+button.convert {
+  background: #ff8177;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button.convert:hover {
+  background: #ff5e62;
+  box-shadow: 0px 4px 10px rgba(255, 94, 98, 0.4);
+}
+
+/* For small screens */
+@media (max-width: 480px) {
+  .converter {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .converter input,
+  .converter select {
+    width: 100%;
+  }
+}
